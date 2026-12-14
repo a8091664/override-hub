@@ -26,15 +26,15 @@ function main(config) {
     "DOMAIN-SUFFIX,steam.apac.qtlglb.com,DIRECT",
     "DOMAIN-SUFFIX,f3b7q2p3.ssl.hwcdn.net,DIRECT",
     // —— 商店/社区页面：走代理（可以打开网页）——
-    "DOMAIN-SUFFIX,store.steampowered.com,Proxies",
-    "DOMAIN-SUFFIX,steamcommunity.com,Proxies",
-    "DOMAIN-SUFFIX,steamstatic.com,Proxies",
-    "DOMAIN-SUFFIX,steam-chat.com,Proxies",
-    "DOMAIN-SUFFIX,s.team,Proxies",
-    "DOMAIN-SUFFIX,valvesoftware.com,Proxies",
+    "DOMAIN-SUFFIX,store.steampowered.com,雪山·Link",
+    "DOMAIN-SUFFIX,steamcommunity.com,雪山·Link",
+    "DOMAIN-SUFFIX,steamstatic.com,雪山·Link",
+    "DOMAIN-SUFFIX,steam-chat.com,雪山·Link",
+    "DOMAIN-SUFFIX,s.team,雪山·Link",
+    "DOMAIN-SUFFIX,valvesoftware.com,雪山·Link",
     // —— 漫画站 ——
-    "DOMAIN-SUFFIX,manhuagui.com,Proxies",
-    "DOMAIN-SUFFIX,hamreus.com,Proxies",
+    "DOMAIN-SUFFIX,manhuagui.com,雪山·Link",
+    "DOMAIN-SUFFIX,hamreus.com,雪山·Link",
     // —— 这里放需要直连的 ——
   ];
   config.rules = steamDirect.concat(config.rules || []);
